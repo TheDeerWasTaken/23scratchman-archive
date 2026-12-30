@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <rect width="480" height="360" fill="#f2eeea"/>
+  <g stroke="rgba(17,17,19,0.06)" stroke-width="1">
+    <line x1="0" y1="90" x2="480" y2="90"/><line x1="0" y1="180" x2="480" y2="180"/>
+    <line x1="0" y1="270" x2="480" y2="270"/><line x1="120" y1="0" x2="120" y2="360"/>
+    <line x1="240" y1="0" x2="240" y2="360"/><line x1="360" y1="0" x2="360" y2="360"/>
+  </g>
+  <circle cx="410" cy="70" r="68" fill="#d92638" opacity="0.22"/>
+  <rect x="34" y="34" width="128" height="30" rx="15" fill="#d92638"/>
+  <text x="98" y="54" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="13" fill="#ffffff">FAV #2</text>
+  <text x="34" y="218" font-family="system-ui, sans-serif" font-weight="800" font-size="30" fill="#111113">Appel v1.4</text>
+  <text x="34" y="252" font-family="system-ui, sans-serif" font-weight="600" font-size="15" fill="#5a5a64">Sample Thumbnail · Run scraper to replace</text>
+  <rect x="34" y="294" width="90" height="8" rx="4" fill="#d92638"/>
+</svg>

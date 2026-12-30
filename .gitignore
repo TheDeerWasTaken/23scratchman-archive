@@ -1,0 +1,6 @@
+data/checkpoint.json
+data/archive.json
+data/scrape.log
+scrape_scratch.py
+download_avatars.py
+*.zip

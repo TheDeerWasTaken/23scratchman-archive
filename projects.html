@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects Catalog — 23ScratchMan Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/png" href="assets/avatar-history/2020-03-24.png" />
+  <link rel="apple-touch-icon" href="assets/avatar-history/2020-03-24.png" />
+  <!-- Tip: once hosted, replace og:image / twitter:image with your full live URL -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="All Projects — 23ScratchMan Archive" />
+  <meta property="og:description" content="Search, sort, and explore every shared Scratch project and favourite from 23ScratchMan." />
+  <meta property="og:image" content="assets/avatar-history/2020-03-24.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="All Projects — 23ScratchMan Archive" />
+  <meta name="twitter:description" content="Search, sort, and explore every shared Scratch project and favourite from 23ScratchMan." />
+  <meta name="twitter:image" content="assets/avatar-history/2020-03-24.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="catalog">
+  <div class="page-glow" aria-hidden="true"></div>
+  <div id="sample-banner" class="sample-banner" hidden></div>
+
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a class="brand-lockup" href="index.html">
+        <span class="brand-monogram">23</span>
+        <span>23ScratchMan</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-link" href="index.html">Profile</a>
+        <a class="nav-link active" href="projects.html">All Projects</a>
+        <a class="nav-link" href="projects.html?view=favorites">Favourites</a>
+        <a class="nav-link" href="users.html?tab=followers">Community</a>
+        <a class="nav-link" href="index.html#comments">Comments</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-primary btn-sm random-nav-btn" type="button" data-random-project title="Jump to a random project"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.3" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.3" fill="currentColor"/></svg><span class="random-label">Random</span></button>
+        <a class="btn btn-outline btn-sm" href="https://shaheer.tfwgsites.com/">← Portfolio</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section" style="padding-top:46px;">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow" id="catalog-eyebrow">Complete Catalog</span>
+          <h1 class="h2-display" id="catalog-heading" style="margin-top:12px;">Every shared <span class="accent-word">project</span></h1>
+          <p class="muted" id="catalog-count" style="margin:8px 0 0;">Loading projects…</p>
+        </div>
+        <div class="header-actions">
+          <div class="tab-bar" role="tablist">
+            <button class="tab-btn active" type="button" data-catalog-tab="shared">Shared <span class="tab-count" id="catalog-tab-shared-count">0</span></button>
+            <button class="tab-btn" type="button" data-catalog-tab="favorites">Favourites <span class="tab-count" id="catalog-tab-fav-count">0</span></button>
+          </div>
+          <a class="btn btn-outline btn-sm" href="index.html">← Profile</a>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <input id="catalog-search" class="search-input" type="search" placeholder="Search by title, author, description, credits, or project ID…" aria-label="Search projects" />
+        <select id="catalog-sort" class="select-control" aria-label="Sort projects">
+          <option value="order">Scratch order (default)</option>
+          <option value="newest">Newest shared</option>
+          <option value="oldest">Oldest shared</option>
+          <option value="views">Most viewed</option>
+          <option value="loves">Most loved</option>
+          <option value="remixes">Most remixed</option>
+        </select>
+        <div class="view-toggle" role="group" aria-label="View mode">
+          <button id="view-grid-btn" class="active" type="button">Grid</button>
+          <button id="view-list-btn" type="button">List</button>
+        </div>
+      </div>
+
+      <div id="catalog-year-pill" style="margin-bottom:18px;" hidden></div>
+      <div class="projects-grid" id="catalog-grid"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">23ScratchMan Archive</div>
+        <p class="footer-asof" data-asof>All data is accurate as of Dec 29, 2026</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Profile</a>
+        <a href="projects.html">All Projects</a>
+        <a href="projects.html?view=favorites">Favourites</a>
+        <a href="users.html?tab=followers">Community</a>
+        <a href="https://scratch.mit.edu/users/23ScratchMan/" target="_blank" rel="noopener noreferrer">Scratch ↗</a>
+        <a href="https://shaheer.tfwgsites.com/">Back to Portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/archive-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

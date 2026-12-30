@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>23ScratchMan — Local Scratch Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/png" href="assets/avatar-history/2020-03-24.png" />
+  <link rel="apple-touch-icon" href="assets/avatar-history/2020-03-24.png" />
+  <!-- Tip: once hosted, replace og:image / twitter:image with your full live URL -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="23ScratchMan — Local Scratch Archive" />
+  <meta property="og:description" content="Browse 23ScratchMan's archived Scratch profile, 217 shared projects, hall of fame stats, era timeline, and community comments." />
+  <meta property="og:image" content="assets/avatar-history/2020-03-24.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="23ScratchMan — Local Scratch Archive" />
+  <meta name="twitter:description" content="Browse 23ScratchMan's archived Scratch profile, 217 shared projects, hall of fame stats, era timeline, and community comments." />
+  <meta name="twitter:image" content="assets/avatar-history/2020-03-24.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home">
+  <div class="page-glow" aria-hidden="true"></div>
+  <div id="sample-banner" class="sample-banner" hidden></div>
+
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a class="brand-lockup" href="index.html">
+        <span class="brand-monogram">23</span>
+        <span>23ScratchMan</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-link active" href="index.html">Profile</a>
+        <a class="nav-link" href="projects.html">All Projects</a>
+        <a class="nav-link" href="projects.html?view=favorites">Favourites</a>
+        <a class="nav-link" href="users.html?tab=followers">Community</a>
+        <a class="nav-link" href="#comments">Comments</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-primary btn-sm random-nav-btn" type="button" data-random-project title="Jump to a random project"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.3" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.3" fill="currentColor"/></svg><span class="random-label">Random</span></button>
+        <!-- Update href below to your main portfolio URL -->
+        <a class="btn btn-outline btn-sm" href="https://shaheer.tfwgsites.com/" title="Customize this placeholder link to your portfolio">← Portfolio</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Profile Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="reveal is-visible">
+            <span class="eyebrow">Local-First Scratch Archive</span>
+            <div class="hero-identity">
+              <div class="avatar-frame">
+                <img id="profile-avatar" src="assets/avatar.svg" alt="23ScratchMan" />
+              </div>
+              <div>
+                <h1 class="h1-display" id="profile-username">23ScratchMan</h1>
+                <div class="meta-pills">
+                  <span class="meta-pill">Scratcher</span>
+                  <span class="meta-pill" id="profile-joined">Joined Dec 9, 2016</span>
+                  <span class="meta-pill" id="profile-country">Canada</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-cta-row">
+              <a class="btn btn-primary" id="show-all-projects-btn" href="projects.html">Show all projects →</a>
+              <button class="btn btn-outline" id="hero-random-btn" type="button" data-random-project><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.3" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.3" fill="currentColor"/></svg> Random Project</button>
+              <a class="btn btn-dark" id="scratch-profile-link" href="https://scratch.mit.edu/users/23ScratchMan/" target="_blank" rel="noopener noreferrer">Open on Scratch ↗</a>
+            </div>
+
+            <div class="stats-strip">
+              <div class="stat-tile">
+                <div class="stat-value" id="stat-projects">217</div>
+                <div class="stat-label">Shared Projects</div>
+              </div>
+              <div class="stat-tile">
+                <div class="stat-value" id="stat-followers">—</div>
+                <div class="stat-label">Followers</div>
+              </div>
+              <div class="stat-tile">
+                <div class="stat-value" id="stat-views">—</div>
+                <div class="stat-label">Total Views</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-cards reveal is-visible">
+            <div class="info-card">
+              <span class="sticker-badge">About me</span>
+              <p class="bio-text" id="profile-bio"></p>
+            </div>
+            <div class="info-card">
+              <span class="sticker-badge">What I'm working on</span>
+              <p class="bio-text" id="profile-status"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-Bleed Dark Marquee Ribbon -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">23ScratchMan <span class="marquee-dot"></span></span>
+        <span class="marquee-item">217 Shared Projects <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Scrolling Platformers <span class="marquee-dot"></span></span>
+        <span class="marquee-item">TurboWarp Ready <span class="marquee-dot"></span></span>
+        <span class="marquee-item">12/9/2016 – 4/28/2021 <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Offline Forever <span class="marquee-dot"></span></span>
+        <span class="marquee-item">23ScratchMan <span class="marquee-dot"></span></span>
+        <span class="marquee-item">217 Shared Projects <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Scrolling Platformers <span class="marquee-dot"></span></span>
+        <span class="marquee-item">TurboWarp Ready <span class="marquee-dot"></span></span>
+        <span class="marquee-item">12/9/2016 – 4/28/2021 <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Offline Forever <span class="marquee-dot"></span></span>
+      </div>
+    </div>
+
+
+    <!-- Hall of Fame & Fun Stats -->
+    <section class="section section-mist" id="hall-of-fame">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Highlights</span>
+            <h2 class="h2-display" style="margin-top:12px;">Hall of <span class="accent-word">fame</span></h2>
+            <p class="muted" style="margin:8px 0 0; font-size:14.5px;">Career totals, all-time record holders, and the most active commenters in the archive.</p>
+          </div>
+        </div>
+
+        <div class="career-pills" id="career-stats-strip"></div>
+
+        <div class="records-grid" id="records-grid"></div>
+
+        <div class="info-card reveal" style="margin-top:24px;">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:16px;">
+            <span class="sticker-badge" style="margin-bottom:0;">Top Commenters</span>
+            <span class="muted" style="font-size:12.5px;">Across all projects, replies &amp; profile comments (excluding 23ScratchMan)</span>
+          </div>
+          <div class="leaderboard-grid" id="top-commenters-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2016–2021 Era Timeline -->
+    <section class="section" id="era-timeline">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Archive Years</span>
+            <h2 class="h2-display" style="margin-top:12px;">Era <span class="accent-word">timeline</span></h2>
+            <p class="muted" style="margin:8px 0 0; font-size:14.5px;">Year-by-year breakdown of shared projects and total views. Click any bar to browse that year.</p>
+          </div>
+          <div class="tab-bar" role="tablist" aria-label="Timeline metric">
+            <button class="tab-btn active" type="button" data-era-metric="projects">Projects</button>
+            <button class="tab-btn" type="button" data-era-metric="views">Views</button>
+          </div>
+        </div>
+        <div class="info-card reveal">
+          <div class="era-chart" id="era-chart"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shared Projects Preview -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Shared Projects</span>
+            <h2 class="h2-display" style="margin-top:12px;">Latest <span class="accent-word">builds</span></h2>
+          </div>
+          <a class="btn btn-primary" href="projects.html">Show all projects →</a>
+        </div>
+        <div class="projects-grid" id="featured-projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Favourited Projects -->
+    <section class="section section-mist" id="favorites">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Curated Picks</span>
+            <h2 class="h2-display" style="margin-top:12px;">Favourited <span class="accent-word">projects</span></h2>
+          </div>
+          <a class="btn btn-outline" id="view-all-favorites-btn" href="projects.html?view=favorites">View all favourites →</a>
+        </div>
+        <div class="projects-grid" id="favorites-grid"></div>
+      </div>
+    </section>
+
+    <!-- Followers / Following -->
+    <section class="section" id="community">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Community</span>
+            <h2 class="h2-display" style="margin-top:12px;">Scratch <span class="accent-word">followers</span></h2>
+            <p class="muted" id="followers-count-label" style="margin:8px 0 0;"></p>
+          </div>
+          <div class="header-actions">
+            <a class="btn btn-outline btn-sm" id="view-all-users-btn" href="users.html?tab=followers">View all followers →</a>
+          </div>
+        </div>
+        <div class="users-grid" id="social-users-grid"></div>
+      </div>
+    </section>
+
+    <!-- Profile Comments -->
+    <section class="section section-mist" id="comments">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Guestbook</span>
+            <h2 class="h2-display" style="margin-top:12px;">Profile <span class="accent-word">comments</span></h2>
+            <p class="muted" id="profile-comments-count" style="margin:8px 0 0;"></p>
+          </div>
+        </div>
+        <div class="comments-stack" id="profile-comments-list"></div>
+        <div style="text-align:center; margin-top:24px;">
+          <button class="btn btn-dark" id="load-more-comments" type="button" hidden>Load more comments</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profile Picture History -->
+    <section class="section" id="avatar-history">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Timeline</span>
+            <h2 class="h2-display" style="margin-top:12px;">Profile picture <span class="accent-word">history</span></h2>
+            <p class="muted" id="avatar-history-subtitle" style="margin:8px 0 0; font-size:14.5px;">
+              Newest on the left, oldest on the right. Click any avatar to enlarge.
+            </p>
+          </div>
+        </div>
+        <div class="avatar-history-track" id="avatar-history-track"></div>
+      </div>
+    </section>
+
+    <!-- Avatar Lightbox Modal -->
+    <div class="modal-backdrop" id="avatar-lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="avatar-lightbox-title">
+      <div class="modal-panel" style="max-width:440px;">
+        <div class="modal-header">
+          <h3 class="h3-display" id="avatar-lightbox-title">Profile Picture</h3>
+          <button class="btn btn-outline btn-sm" id="close-avatar-lightbox" type="button">Close ✕</button>
+        </div>
+        <div class="modal-body" style="align-items:center; text-align:center;">
+          <img id="avatar-lightbox-img" class="avatar-lightbox-img" src="" alt="" />
+          <p class="muted" id="avatar-lightbox-caption" style="margin:4px 0 0; font-size:14px;"></p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">23ScratchMan Archive</div>
+        <p class="footer-asof" data-asof>All data is accurate as of Dec 29, 2026</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Profile</a>
+        <a href="projects.html">All Projects</a>
+        <a href="projects.html?view=favorites">Favourites</a>
+        <a href="users.html?tab=followers">Community</a>
+        <a href="https://scratch.mit.edu/users/23ScratchMan/" target="_blank" rel="noopener noreferrer">Scratch ↗</a>
+        <a href="https://shaheer.tfwgsites.com/">Back to Portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/archive-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
